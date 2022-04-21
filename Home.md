@@ -4,7 +4,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Major
 - measurements
-- hashrate predictions into model
+- [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
