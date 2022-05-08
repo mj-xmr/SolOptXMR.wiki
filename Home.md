@@ -3,10 +3,11 @@ Welcome to the SolOptXMR wiki!
 # TODO
 
 ## Major
-- json config of batteries / computers
 - weather
+- present multiple solutions in a HTML file
 - measurements
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
+
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
