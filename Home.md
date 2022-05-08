@@ -2,9 +2,15 @@ Welcome to the SolOptXMR wiki!
 
 # TODO
 
-## Major
+## Minimum
+- geo location in json
 - weather
+- proper solar readout
+- UIs - console + curses + Qt 
+- temperature safety
 - present multiple solutions in a HTML file
+
+## Major
 - measurements
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 
