@@ -4,7 +4,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Minimum
 - all jsons under the local config directory
-- ~~weather~~
+- weather: predict 3 days ahead
 - proper solar readout
 - UIs: console + curses + Qt 
 - temperature safety
