@@ -3,10 +3,10 @@ Welcome to the SolOptXMR wiki!
 # TODO
 
 ## Minimum
-- geo location in json
-- weather
+- all jsons under the local config directory
+- ~~weather~~
 - proper solar readout
-- UIs - console + curses + Qt 
+- UIs: console + curses + Qt 
 - temperature safety
 - present multiple solutions in a HTML file
 
