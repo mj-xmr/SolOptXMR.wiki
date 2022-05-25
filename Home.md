@@ -12,6 +12,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Major
 - measurements
+- translate measured voltage into battery charge in Ah
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 
 
