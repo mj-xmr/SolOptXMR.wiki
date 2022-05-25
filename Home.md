@@ -3,7 +3,7 @@ Welcome to the SolOptXMR wiki!
 # TODO
 
 ## Minimum
-- all jsons under the local config directory
+- ~~all jsons under the local config directory~~
 - ~~weather: predict 3 days ahead~~
 - ~~proper solar readout~~
 - UIs: console + curses + Qt 
