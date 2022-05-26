@@ -22,4 +22,4 @@ Welcome to the SolOptXMR wiki!
 
 ## Future work
 - compare historical results against each other across time, to measure the discrepancy
-- cloud forecast [1](https://github.com/pvlib/pvlib-python/blob/v0.9.0/pvlib/forecast.py) [2](https://pvlib-python.readthedocs.io/en/stable/user_guide/forecasts.html#cloud-cover-and-radiation) [3](https://solarforecastarbiter-core.readthedocs.io/en/stable/reference-forecasts.html)
+- detailed cloud forecast [1](https://github.com/pvlib/pvlib-python/blob/v0.9.0/pvlib/forecast.py) [2](https://pvlib-python.readthedocs.io/en/stable/user_guide/forecasts.html#cloud-cover-and-radiation) [3](https://solarforecastarbiter-core.readthedocs.io/en/stable/reference-forecasts.html)
