@@ -18,7 +18,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
-- store the calculation results locally and archive them
+- store the calculation results locally and archive them for further analysis
 
 ## Future work
 - compare historical results against each other across time, to measure the discrepancy
