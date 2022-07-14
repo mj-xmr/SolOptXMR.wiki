@@ -12,7 +12,9 @@ Welcome to the SolOptXMR wiki!
 
 ## Major
 - measurements
-- translate measured voltage into battery charge in Ah
+- ~~translate measured voltage into battery charge in Ah~~
+- model voltage loss from attaching consumers
+- model charge voltage to State of Charge 
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
