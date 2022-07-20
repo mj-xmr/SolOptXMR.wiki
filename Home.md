@@ -19,6 +19,8 @@ Welcome to the SolOptXMR wiki!
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
+## Bugs
+- opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
