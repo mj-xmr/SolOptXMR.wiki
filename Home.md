@@ -20,7 +20,7 @@ Welcome to the SolOptXMR wiki!
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
 ## Bugs
-- opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`
+- opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`. It might be related to OSX bug.
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
