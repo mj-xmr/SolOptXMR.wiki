@@ -15,7 +15,8 @@ Welcome to the SolOptXMR wiki!
 - measurements
 - ~~translate measured voltage into battery charge in Ah~~
 - model voltage loss from attaching consumers
-- model charge voltage to State of Charge 
+- model charge voltage to State of Charge
+- Support more PCs by improving the combination algorithm (currently up to 2 PCs are supported)
 - automatically switching on & off the PCs
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
