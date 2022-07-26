@@ -34,3 +34,4 @@ Welcome to the SolOptXMR wiki!
 - detailed cloud forecast [1](https://github.com/pvlib/pvlib-python/blob/v0.9.0/pvlib/forecast.py) [2](https://pvlib-python.readthedocs.io/en/stable/user_guide/forecasts.html#cloud-cover-and-radiation) [3](https://solarforecastarbiter-core.readthedocs.io/en/stable/reference-forecasts.html)
 - synthetically increase the load during days of rapidly alternating clouded/sunny sky to reduce the shock on the inverter
 - predict and evaluate future network difficulty fluctuations. Right now we're just displaying the current situation.
+- more work on optimization algorithm: fuzzification between the bands
