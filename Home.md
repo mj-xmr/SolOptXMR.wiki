@@ -27,6 +27,7 @@ Welcome to the SolOptXMR wiki!
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
 - doc: cable sizes vs max current
+- doc: fuses on battery, cables and inverter's grounding. Mention synthetic load
 
 ## Future work
 - compare historical results against each other across time, to measure the discrepancy
