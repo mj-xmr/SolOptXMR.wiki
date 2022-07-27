@@ -28,7 +28,7 @@ Welcome to the SolOptXMR wiki!
 - [type hints](https://docs.python.org/3/library/typing.html)
 - doc: cable sizes vs max current
 - doc: fuses on battery, cables and inverter's grounding. Mention synthetic load
-- doc: measure and document battery voltage vs. temperature.
+- doc: measure and document battery voltage vs. temperature, esp. across the night.
 
 ## Lifepo4 bats
 - https://footprinthero.com/lifepo4-battery-voltage-charts
