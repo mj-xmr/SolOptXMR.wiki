@@ -29,6 +29,11 @@ Welcome to the SolOptXMR wiki!
 - doc: cable sizes vs max current
 - doc: fuses on battery, cables and inverter's grounding. Mention synthetic load
 
+## Lifepo4 bats
+- https://footprinthero.com/lifepo4-battery-voltage-charts
+- https://pushevs.com/2018/01/29/2018-nissan-leaf-battery-real-specs/
+- https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries
+
 ## Future work
 - compare historical results against each other across time, to measure the discrepancy
 - detailed cloud forecast [1](https://github.com/pvlib/pvlib-python/blob/v0.9.0/pvlib/forecast.py) [2](https://pvlib-python.readthedocs.io/en/stable/user_guide/forecasts.html#cloud-cover-and-radiation) [3](https://solarforecastarbiter-core.readthedocs.io/en/stable/reference-forecasts.html)
