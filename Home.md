@@ -30,6 +30,7 @@ Welcome to the SolOptXMR wiki!
 - doc: cable sizes vs max current
 - doc: fuses on battery, cables (industrial), mppt's radiator, that can overheat and inverter's grounding. Mention synthetic load
 - doc: measure and document battery voltage vs. temperature, esp. across the night.
+- doc: grounding https://www.solaris-shop.com/blog/grounding-techniques-to-prevent-inverter-damage/
 
 ## Lifepo4 bats
 - https://footprinthero.com/lifepo4-battery-voltage-charts
