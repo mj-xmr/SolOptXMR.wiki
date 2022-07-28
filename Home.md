@@ -35,6 +35,7 @@ Welcome to the SolOptXMR wiki!
 - https://footprinthero.com/lifepo4-battery-voltage-charts
 - https://pushevs.com/2018/01/29/2018-nissan-leaf-battery-real-specs/
 - https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries
+- https://www.rebel-cell.com/knowledge-base/the-discharge-and-capacity-of-batteries/
 
 ## Future work
 - compare historical results against each other across time, to measure the discrepancy
