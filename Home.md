@@ -22,6 +22,10 @@ Welcome to the SolOptXMR wiki!
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
+## Testing
+- prep. testing scheme for the end results without having to do heavy calculations
+- simulate some found solutions to test the production path in a fast way
+
 ## Bugs
 - opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`. It might be related to the [OSX bug](https://github.com/mj-xmr/SolOptXMR/issues/44).
 
@@ -31,6 +35,7 @@ Welcome to the SolOptXMR wiki!
 - doc: fuses on battery, cables (industrial), mppt's radiator, that can overheat and inverter's grounding. Mention synthetic load
 - doc: measure and document battery voltage vs. temperature, esp. across the night.
 - doc: grounding https://www.solaris-shop.com/blog/grounding-techniques-to-prevent-inverter-damage/
+- 3 line plots by stacking 2 blocks on top of one another
 
 ## Lifepo4 bats
 - https://footprinthero.com/lifepo4-battery-voltage-charts
