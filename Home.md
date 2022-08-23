@@ -13,6 +13,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Major
 - measurements
+- scheduling for further days requires setting these days for the `at` command as well (+ tests of course)
 - ~~translate measured voltage into battery charge in Ah~~
 - model voltage loss from attaching consumers
 - model charge voltage to State of Charge
