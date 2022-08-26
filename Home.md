@@ -18,7 +18,7 @@ Welcome to the SolOptXMR wiki!
 - model voltage loss from attaching consumers
 - model charge voltage to State of Charge
 - multiply the voltage of the voltage functions by the multiple of (system.json voltage / 12V) 
-- Support more PCs by improving the combination algorithm (currently up to 2 PCs are supported)
+- ~~Support more PCs by improving the combination algorithm (currently up to 2 PCs are supported)~~
 - automatically switching on & off the PCs
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
@@ -26,6 +26,7 @@ Welcome to the SolOptXMR wiki!
 ## Testing
 - prep. testing scheme for the end results without having to do heavy calculations
 - simulate some found solutions to test the production path in a fast way
+- the search algo gets confused if the initial conditions show battery overcharge
 
 ## Bugs
 - opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`. It might be related to the [OSX bug](https://github.com/mj-xmr/SolOptXMR/issues/44).
