@@ -15,11 +15,12 @@ Welcome to the SolOptXMR wiki!
 - measurements
 - scheduling for further days requires setting these days for the `at` command as well (+ tests of course)
 - ~~translate measured voltage into battery charge in Ah~~
+- ~~model charge voltage to State of Charge~~
 - model voltage loss from attaching consumers
-- model charge voltage to State of Charge
-- multiply the voltage of the voltage functions by the multiple of (system.json voltage / 12V) 
+- multiply the voltage of the voltage functions by the multiple of (system.json voltage / 12V)
+- 2 phased optimization: first see which setups treat the battery well, then from these select those which maximize profits
 - ~~Support more PCs by improving the combination algorithm (currently up to 2 PCs are supported)~~
-- automatically switching on & off the PCs
+- ~~automatically switching on & off the PCs~~. Needs documentation & scripts
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
