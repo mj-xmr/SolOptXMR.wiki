@@ -30,7 +30,7 @@ Welcome to the SolOptXMR wiki!
 - the search algo gets confused if the initial conditions show battery overcharge
 
 ## Known bugs
-- setting wind turbine's count to 0 leads to crashes after calling the opti program from Python
+- setting wind turbine's count to 0 leads to crashes after calling the `opti` program from Python
 - opti app writes to `/tmp`, rather than to the `ConfSol.m_outDir`. It might be related to the [OSX bug](https://github.com/mj-xmr/SolOptXMR/issues/44).
 
 ## Minor
