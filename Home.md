@@ -7,12 +7,14 @@ Welcome to the SolOptXMR wiki!
 - ~~weather: predict 3 days ahead~~
 - ~~proper solar readout~~
 - UIs: console + curses + Qt 
-- temperature safety
+- temperature safety - use the script at startup
 - present multiple solutions in a HTML file
 - document rectangle recognition
 
 ## Major
 - measurements
+- interface for custom energy sources like wind
+- automated download of mining software
 - scheduling for further days requires setting these days for the `at` command as well (+ tests of course)
 - ~~translate measured voltage into battery charge in Ah~~
 - ~~model charge voltage to State of Charge~~
@@ -35,6 +37,7 @@ Welcome to the SolOptXMR wiki!
 
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
+- doc: how to enable MSR module
 - doc: cable sizes vs max current
 - doc: fuses on battery, cables (industrial), mppt's radiator, that can overheat and inverter's grounding. Mention synthetic load
 - doc: measure and document battery voltage vs. temperature, esp. across the night.
@@ -53,3 +56,4 @@ Welcome to the SolOptXMR wiki!
 - synthetically increase the load during days of rapidly alternating clouded/sunny sky to reduce the shock on the inverter
 - predict and evaluate future network difficulty fluctuations. Right now we're just displaying the current situation.
 - more work on optimization algorithm: fuzzification between the bands
+- flywheels & hydro storage
