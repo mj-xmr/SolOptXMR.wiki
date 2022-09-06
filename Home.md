@@ -56,4 +56,5 @@ Welcome to the SolOptXMR wiki!
 - synthetically increase the load during days of rapidly alternating clouded/sunny sky to reduce the shock on the inverter
 - predict and evaluate future network difficulty fluctuations. Right now we're just displaying the current situation.
 - more work on optimization algorithm: fuzzification between the bands
+- algo: use decision tree, rather than a fully random choosing
 - flywheels & hydro storage
