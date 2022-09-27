@@ -18,6 +18,7 @@ Welcome to the SolOptXMR wiki!
 - scheduling for further days requires setting these days for the `at` command as well (+ tests of course)
 - ~~translate measured voltage into battery charge in Ah~~
 - ~~model charge voltage to State of Charge~~
+- allow for a custom energy input plugin
 - model voltage loss from attaching consumers
 - multiply the voltage of the voltage functions by the multiple of (system.json voltage / 12V)
 - 2 phased optimization: first see which setups treat the battery well, then from these select those which maximize profits
