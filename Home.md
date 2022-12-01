@@ -7,30 +7,30 @@ Welcome to the SolOptXMR wiki!
 - ~~weather: predict 3 days ahead~~
 - ~~proper solar readout~~
 - UIs: console + curses + Qt 
-- temperature safety - use the script at startup
+- ~~temperature safety - use the script at startup~~
 - present multiple solutions in a HTML file
 - document rectangle recognition
 
 ## Major
 - measurements
 - interface for custom energy sources like wind
-- automated download of mining software
+- ~~automated download of mining software~~
 - scheduling for further days requires setting these days for the `at` command as well (+ tests of course)
 - ~~translate measured voltage into battery charge in Ah~~
 - ~~model charge voltage to State of Charge~~
 - allow for a custom energy input plugin
 - model voltage loss from attaching consumers
 - multiply the voltage of the voltage functions by the multiple of (system.json voltage / 12V)
-- 2 phased optimization: first see which setups treat the battery well, then from these select those which maximize profits
+- ~~2 phased optimization: first see which setups treat the battery well, then from these select those which maximize profits~~
 - ~~Support more PCs by improving the combination algorithm (currently up to 2 PCs are supported)~~
 - ~~automatically switching on & off the PCs~~. Needs documentation & scripts
 - [hashrate](https://2miners.com/xmr-network-difficulty) predictions into model
 - OSX support. [Issue link](https://github.com/mj-xmr/SolOptXMR/issues/44)
 
 ## Testing
-- prep. testing scheme for the end results without having to do heavy calculations
-- simulate some found solutions to test the production path in a fast way
-- the search algo gets confused if the initial conditions show battery overcharge
+- ~~prep. testing scheme for the end results without having to do heavy calculations~~
+- ~~simulate some found solutions to test the production path in a fast way~~
+- ~~the search algo gets confused if the initial conditions show battery overcharge~~
 
 ## Known bugs
 - setting wind turbine's count to 0 leads to crashes after calling the `opti` program from Python
@@ -58,5 +58,5 @@ Welcome to the SolOptXMR wiki!
 - synthetically increase the load during days of rapidly alternating clouded/sunny sky to reduce the shock on the inverter
 - predict and evaluate future network difficulty fluctuations. Right now we're just displaying the current situation.
 - more work on optimization algorithm: fuzzification between the bands
-- algo: use decision tree, rather than a fully random choosing
+- algo: use decision tree, or genetic algo, rather than a fully random choosing
 - flywheels & hydro storage
