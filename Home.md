@@ -8,7 +8,7 @@ Welcome to the SolOptXMR wiki!
 - ~~proper solar readout~~
 - UIs: console + curses + Qt 
 - ~~temperature safety - use the script at startup~~
-- present multiple solutions in a HTML file
+- present multiple solutions in a HTML file (Partly done: using console)
 - document rectangle recognition
 
 ## Major
