@@ -39,11 +39,11 @@ Welcome to the SolOptXMR wiki!
 ## Minor
 - [type hints](https://docs.python.org/3/library/typing.html)
 - doc: how to enable MSR module
-- doc: cable sizes vs max current
+- ~~doc: cable sizes vs max current~~
 - doc: fuses on battery, cables (industrial), mppt's radiator, that can overheat and inverter's grounding. Mention synthetic load
 - doc: measure and document battery voltage vs. temperature, esp. across the night.
 - doc: grounding https://www.solaris-shop.com/blog/grounding-techniques-to-prevent-inverter-damage/
-- 3 line plots by stacking 2 blocks on top of one another
+- ~~3 line plots by stacking 2 blocks on top of one another~~
 
 ## Lifepo4 bats
 - https://footprinthero.com/lifepo4-battery-voltage-charts
