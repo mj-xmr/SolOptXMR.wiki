@@ -9,7 +9,7 @@ Welcome to the SolOptXMR wiki!
 - UIs: console + curses + Qt 
 - ~~temperature safety - use the script at startup~~
 - present multiple solutions in a HTML file (Partly done: using console)
-- document rectangle recognition
+- ~~document rectangle recognition~~
 
 ## Major
 - measurements
