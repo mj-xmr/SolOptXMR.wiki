@@ -11,6 +11,10 @@ Welcome to the SolOptXMR wiki!
 - present multiple solutions in a HTML file (Partly done: using console)
 - ~~document rectangle recognition~~
 - Docker images
+- Windows port
+- OSX fixes
+- Rpi CI
+- minimize Python dependencies, based on User choices
 
 ## Major
 - measurements
