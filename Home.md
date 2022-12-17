@@ -68,3 +68,4 @@ Welcome to the SolOptXMR wiki!
 - algo: use decision tree, or genetic algo, rather than a fully random choosing
 - flywheels & hydro storage
 - choose habits via console and their text ID
+- habits need to be able to be declared as optional, and ran only when there's enough power
