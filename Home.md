@@ -67,3 +67,4 @@ Welcome to the SolOptXMR wiki!
 - more work on optimization algorithm: fuzzification between the bands
 - algo: use decision tree, or genetic algo, rather than a fully random choosing
 - flywheels & hydro storage
+- choose habits via console and their text ID
