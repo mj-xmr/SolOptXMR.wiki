@@ -50,6 +50,7 @@ Welcome to the SolOptXMR wiki!
 - doc: measure and document battery voltage vs. temperature, esp. across the night.
 - doc: grounding https://www.solaris-shop.com/blog/grounding-techniques-to-prevent-inverter-damage/
 - ~~3 line plots by stacking 2 blocks on top of one another~~
+- automatically scramble the geo location
 
 ## Lifepo4 bats
 - https://footprinthero.com/lifepo4-battery-voltage-charts
